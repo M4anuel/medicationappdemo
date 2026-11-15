@@ -1,0 +1,6 @@
+[
+  { "id": "praxis-klein", "name": "Praxis Dr. Mara Klein", "email": "bestellungen@praxis-klein.example", "city": "Bern", "phone": "+41 31 555 01 10", "language": "de", "location": { "address": "Musterstrasse 10", "postalCode": "3000", "city": "Bern", "country": "CH", "latitude": 46.948, "longitude": 7.4474 } },
+  { "id": "diabeteszentrum", "name": "City Diabetes Clinic", "email": "medikamente@diabeteszentrum.example", "city": "Bern", "phone": "+41 31 555 02 20", "language": "en", "location": { "address": "Spitalgasse 20", "postalCode": "3011", "city": "Bern", "country": "CH", "latitude": 46.9486, "longitude": 7.44 } },
+  { "id": "kardiologie-nord", "name": "Kardiologie Nord", "email": "rezept@kardiologie-nord.example", "city": "Bern", "phone": "+41 31 555 03 30", "language": "de", "location": { "address": "Nordring 4", "postalCode": "3013", "city": "Bern", "country": "CH", "latitude": 46.958, "longitude": 7.451 } },
+  { "id": "apotheke-bahnhof", "name": "Farmacia della Stazione", "email": "bestellung@bahnhof-apotheke.example", "city": "Lugano", "phone": "+41 91 555 04 40", "language": "it", "location": { "address": "Piazzale Stazione 1", "postalCode": "6900", "city": "Lugano", "country": "CH", "latitude": 46.005, "longitude": 8.946 } }
+]
