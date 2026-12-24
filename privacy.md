@@ -1,6 +1,6 @@
 # DigiMed CH – Datenschutzerklärung / Privacy Policy
 
-Stand / Last updated: 23.12.2026
+Stand / Last updated: 24.12.2026
 
 **Verantwortlich / Responsible:** Manuel Flückiger, Schweiz / Switzerland
 **Kontakt / Contact:** manuel.flueckiger.mf@gmail.com
@@ -46,7 +46,7 @@ Die Namen der Medikamente stammen aus einer Liste, die Teil der App ist (Quelle:
 
 ### Löschen
 
-Wenn Sie die App löschen, werden ihre Daten gelöscht. Wir besitzen keine Kopie und können sie deshalb nicht wiederherstellen. Beachten Sie, dass ein Geräte-Backup (z. B. iCloud oder Google) je nach Ihren Geräteeinstellungen App-Daten enthalten kann.
+Wenn Sie die App löschen, werden ihre Daten gelöscht. Wir besitzen keine Kopie und können sie deshalb nicht wiederherstellen. Auf Android sind die App-Daten vom Geräte-Backup ausgeschlossen. Auf dem iPhone kann ein Geräte-Backup (iCloud oder Computer) je nach Ihren Einstellungen die verschlüsselten App-Daten enthalten.
 
 ### Ihre Rechte
 
@@ -97,7 +97,7 @@ Medication names come from a list that is part of the app (source: Refdata). Not
 
 ### Deletion
 
-Deleting the app deletes its data. We hold no copy and therefore cannot restore it. Note that a device backup (for example iCloud or Google) may contain app data, depending on your device settings.
+Deleting the app deletes its data. We hold no copy and therefore cannot restore it. On Android the app's data is excluded from device backups. On iPhone a device backup (iCloud or computer) may contain the encrypted app data, depending on your settings.
 
 ### Your rights
 
